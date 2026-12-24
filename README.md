@@ -1,4 +1,4 @@
-# Hi, I'm Javier Camargo (`@Havijerc`) 👋
+# Hi, I'm Javier Camargo (`@Havijerc`) ⚛️
 
 Web Developer focused on building fast, lightweight, secure, and **Agent-Ready** websites without unnecessary framework bloat.  
 
